@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+        }
+        .container {
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <!-- Header / Nav -->
+    <header class="bg-white border-b sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="#home" class="text-2xl font-extrabold tracking-tight text-red-600">SweetCrave Bakery</a>
+            <nav class="hidden sm:flex items-center space-x-6 text-gray-700">
+                <a href="#home" class="hover:text-red-600">Home</a>
+                <a href="#menu" class="hover:text-red-600">Menu</a>
+                <a href="#about" class="hover:text-red-600">About</a>
+                <a href="#contact" class="hover:text-red-600">Contact</a>
+                <a href="#policies" class="hover:text-red-600">Policies</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="bg-gradient-to-br from-rose-50 to-red-50">
+        <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight">Freshly Baked. Lovingly Made.</h1>
+                <p class="mt-4 text-gray-600">Artisan cakes, burgers and beverages crafted daily with premium ingredients. Order now for pickup or delivery.</p>
+                <div class="mt-6 flex items-center space-x-3">
+                    <a href="#menu" class="bg-red-500 hover:bg-red-600 text-white font-semibold py-3 px-6 rounded-full transition">Browse Menu</a>
+                    <a href="#contact" class="text-red-600 font-semibold">Get in touch →</a>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <img src="photo-1568901346375-23c9450c58cd.jpeg" alt="Signature cake" class="w-full h-72 object-cover rounded-xl shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <main id="menu" class="flex items-center justify-center py-10">
+        <div class="container mx-auto p-6 bg-white rounded-xl shadow-lg max-w-2xl">
+            <h2 class="text-3xl font-bold text-center mb-6 text-gray-800">Our Menu</h2>
+            
+            <div class="space-y-4">
+            <!-- Dark Forest Cake -->
+            <div class="flex items-center p-4 bg-gray-50 rounded-lg shadow-sm">
+                <img src="photo-1568901346375-23c9450c58cd.jpeg" alt="Dark Forest Cake" class="w-20 h-20 object-cover rounded-md mr-4">
+                <div class="flex-grow">
+                    <h2 class="text-xl font-semibold">Dark Forest Cake</h2>
+                    <p class="text-gray-600">1kg</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-lg font-bold text-red-600">₹800/-</span>
+                    <button data-action="buy" data-item="Dark Forest Cake (1kg)" data-price="₹800/-" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 transform hover:scale-105">Buy Now</button>
+                </div>
+            </div>
+
+            <!-- Chicken Burger -->
+            <div class="flex items-center p-4 bg-gray-50 rounded-lg shadow-sm">
+                <img src="photo-1605807646983-377bc5a76493.jpeg" alt="Chicken Burger" class="w-20 h-20 object-cover rounded-md mr-4">
+                <div class="flex-grow">
+                    <h2 class="text-xl font-semibold">Chicken Burger</h2>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-lg font-bold text-red-600">₹80/-</span>
+                    <button data-action="buy" data-item="Chicken Burger" data-price="₹80/-" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 transform hover:scale-105">Buy Now</button>
+                </div>
+            </div>
+
+            <!-- Coke -->
+            <div class="flex items-center p-4 bg-gray-50 rounded-lg shadow-sm">
+                <img src="photo-1667204651371-5d4a65b8b5a9.jpeg" alt="Coke Bottle" class="w-20 h-20 object-cover rounded-md mr-4">
+                <div class="flex-grow">
+                    <h2 class="text-xl font-semibold">300ml Coke</h2>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-lg font-bold text-red-600">₹30/-</span>
+                    <button data-action="buy" data-item="300ml Coke" data-price="₹30/-" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 transform hover:scale-105">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- About -->
+    <section id="about" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="bg-white rounded-xl shadow p-6 md:p-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-2">About SweetCrave Bakery</h3>
+            <p class="text-gray-600">We are a small, independent bakery passionate about quality and taste. Every order is prepared fresh, using responsibly sourced ingredients. Perfect for celebrations, quick bites, and everyday treats.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-white/60">
+        <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-6">
+            <div class="md:col-span-2 bg-white rounded-xl shadow p-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Contact Us</h3>
+                <p class="text-gray-600">Questions or custom orders? Reach us on WhatsApp or email.</p>
+                <div class="mt-4 flex flex-wrap items-center gap-3">
+                    <a id="whatsapp-link" href="https://wa.me/917013237033" target="_blank" rel="noopener" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-full">WhatsApp</a>
+                    <a id="email-link" href="mailto:orders@sweetcrave.example?subject=Order%20Inquiry" class="bg-gray-800 hover:bg-black text-white font-semibold py-2 px-4 rounded-full">Email</a>
+                </div>
+                <p class="mt-4 text-sm text-gray-500">Tip: Replace the phone number and email with your real contact details.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-6">
+                <h4 class="text-lg font-semibold text-gray-800">Store Info</h4>
+                <ul class="mt-2 text-gray-600 space-y-1">
+                    <li>Mon–Sun: 9:00 AM – 9:00 PM</li>
+                    <li>Pickup & local delivery available</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies -->
+    <section id="policies" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-xl shadow p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Privacy Policy</h3>
+                <p class="text-gray-600">We only collect information needed to fulfill your orders and improve our service. We do not share your data with third parties except payment and delivery partners necessary to complete your order.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Refund Policy</h3>
+                <p class="text-gray-600">If there is an issue with your order, contact us within 24 hours with your order details. Eligible orders may be refunded or replaced as appropriate.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Terms & Conditions</h3>
+                <p class="text-gray-600">By placing an order you agree to our processing times, product availability, and pricing as listed. Images are for illustration. Taxes may apply.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t">
+        <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-600">
+            <p>© <span id="year"></span> SweetCrave Bakery. All rights reserved.</p>
+            <div class="flex items-center space-x-4 mt-3 md:mt-0">
+                <a href="#policies" class="hover:text-red-600">Privacy</a>
+                <a href="#policies" class="hover:text-red-600">Refunds</a>
+                <a href="#policies" class="hover:text-red-600">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Contact config - replace with your real details
+        const WHATSAPP_NUMBER = '917013237033'; // e.g., 91XXXXXXXXXX for India
+        const CONTACT_EMAIL = 'orders@sweetcrave.example';
+
+        const whatsappBase = `https://wa.me/${WHATSAPP_NUMBER}`;
+        const emailBase = `mailto:${CONTACT_EMAIL}`;
+        const whatsappLink = document.getElementById('whatsapp-link');
+        const emailLink = document.getElementById('email-link');
+        if (whatsappLink) whatsappLink.href = whatsappBase;
+        if (emailLink) emailLink.href = `${emailBase}?subject=Order%20Inquiry`;
+
+        // Enable Buy Now buttons
+        function buildOrderMessage(itemName, price) {
+            return `Hello SweetCrave Bakery,%0A%0AI would like to order:%0A- Item: ${encodeURIComponent(itemName)}%0A- Price: ${encodeURIComponent(price)}%0A%0APlease confirm availability and delivery/pickup options.`;
+        }
+
+        function handleBuyNowClick(event) {
+            const button = event.currentTarget;
+            const itemName = button.getAttribute('data-item');
+            const price = button.getAttribute('data-price');
+            const message = buildOrderMessage(itemName, price);
+            const waUrl = `${whatsappBase}?text=${message}`;
+            // Prefer WhatsApp, fallback to email
+            window.open(waUrl, '_blank');
+        }
+
+        document.querySelectorAll('[data-action="buy"]').forEach(btn => {
+            btn.addEventListener('click', handleBuyNowClick);
+        });
+    </script>
+</body>
+</html>
